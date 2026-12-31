@@ -6,7 +6,7 @@ class Focuspal < Formula
 
   if Hardware::CPU.arm?
     url "https://github.com/focuspal-sh/homebrew-tap/releases/download/v1.0.8/focuspal-v1.0.8-arm64.tar.gz"
-    sha256 "c72a4545c1dd38bc1f3690f241bcffa95e7e80bd36a512f5a965ff7936f819b2"
+    sha256 "df01ad71957d56e905de3b602a9f79ea6dd889e449cc01ce00b2057f4361e0e4"
   end
 
   head "https://github.com/ShireenAzadSyed/focus-guardian.git", branch: "main"
